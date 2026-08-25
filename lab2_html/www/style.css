@@ -1,0 +1,27 @@
+h3 {
+    color: darkslategray;
+}
+
+.container {
+    color: rgb(32, 137, 130);
+    border-style: groove;
+    border-color: darkred;
+    border-radius: 10px;
+    padding-top: 15px;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-bottom: 15px;
+}
+
+.container-bg {
+    background-color: rgb(226, 198, 161);
+}
+
+.my-font {
+    font-family: "Geist Pixel", sans-serif;
+}
+
+#container-id {
+    color: rgb(120, 74, 42);
+    margin-top: 100px;
+}

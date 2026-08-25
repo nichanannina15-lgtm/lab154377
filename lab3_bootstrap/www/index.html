@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nichanan Tanpuan | Portfolio</title>
+
+    <!-- Google Font: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ============ NAVBAR ============ -->
+    <nav class="navbar navbar-expand-lg sticky-top custom-navbar">
+        <div class="container">
+            <!-- โลโก้ด้านซ้าย -->
+            <a class="navbar-brand logo" href="#hero">ninooreosmoothie</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+                <ul class="navbar-nav gap-lg-4 text-center">
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============ HERO SECTION ============ -->
+    <header id="hero" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center gy-5">
+
+                <!-- รูปโปรไฟล์ ด้านซ้ายสุด -->
+                <div class="col-lg-4 col-md-5 text-center text-md-start">
+                    <div class="profile-frame">
+                        <!-- แทนที่ src ด้วยรูปของคุณ เช่น assets/profile.jpg -->
+                        <img src="assets/profile.jpg" alt="Nichanan Tanpuan profile photo" class="profile-img"
+                            onerror="this.src='https://via.placeholder.com/360x360.png?text=Your+Photo'">
+                    </div>
+                </div>
+
+                <!-- ชื่อ + คำอธิบาย + ปุ่ม -->
+                <div class="col-lg-8 col-md-7">
+                    <p class="eyebrow">Hello, I'm</p>
+                    <h1 class="hero-name">Nichanan Tanpuan</h1>
+                    <p class="hero-name-th">นิชานันท์ ทันเพื่อน</p>
+                    <p class="hero-desc">
+                        Geography student navigating maps, data, and deadlines —
+                        turning coffee, curiosity, and a little chaos into something worth sharing.
+                    </p>
+                    <a href="#contact" class="btn btn-hero mt-3">Contact</a>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- ============ ABOUT SECTION ============ -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="row align-items-center gy-4">
+
+                <!-- รูปด้านข้าง (ใช้รูปเดียวกับ hero แบบย่อ) -->
+                <div class="col-lg-4 text-center">
+                    <div class="profile-frame profile-frame-sm mx-auto">
+                        <img src="assets/profile1.jpg" alt="Nichanan Tanpuan" class="profile-img"
+                            onerror="this.src='https://via.placeholder.com/300x300.png?text=Photo'">
+                    </div>
+                </div>
+
+                <!-- Container สีฟ้า ข้อความสีขาว -->
+                <div class="col-lg-8">
+                    <div class="about-box p-4 p-md-5">
+                        <p class="about-quote mb-4">
+                            "I'm just a geography student trying to survive ArcGIS, assignments, and life."
+                        </p>
+                        <p class="about-quote-sub mb-4">
+                            Professional procrastinator, part-time geography student, full-time problem solver.
+                        </p>
+                        <button class="btn btn-learn-more" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#aboutMore" aria-expanded="false" aria-controls="aboutMore">
+                            Learn more
+                        </button>
+                    </div>
+
+                    <!-- แนะนำตัว About me more (ซ่อน/แสดงด้วย Bootstrap Collapse) -->
+                    <div class="collapse mt-4" id="aboutMore">
+                        <div class="about-more-box p-4 p-md-5">
+                            <div class="row gy-4">
+                                <div class="col-md-6">
+                                    <h5 class="section-label">About me</h5>
+                                    <ul class="list-unstyled about-info-list">
+                                        <li><span>Name</span> Nichanan Thanpuan</li>
+                                        <li><span>Call me</span> Nino</li>
+                                        <li><span>Birth</span> 15 Oct 2004</li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-6">
+                                    <h5 class="section-label">Education</h5>
+                                    <p class="mb-4">Currently surviving at the Department of Geography, Chiang Mai
+                                        University.</p>
+
+                                    <h5 class="section-label">Skills</h5>
+                                    <div class="d-flex flex-wrap gap-2">
+                                        <span class="skill-pill">Sleep</span>
+                                        <span class="skill-pill">Smoking</span>
+                                        <span class="skill-pill">Music</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ PORTFOLIO SECTION ============ -->
+    <section id="portfolio" class="portfolio-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <p class="eyebrow">My work</p>
+                <h2 class="section-title">Portfolio</h2>
+            </div>
+
+            <!-- =====================================================
+           PORTFOLIO PART 1 : SMOSOC68 (Student Union work)
+           ===================================================== -->
+            <div class="portfolio-block smosoc-block mb-5">
+                <h3 class="portfolio-block-title">SMOSOC68</h3>
+                <ul class="smosoc-list">
+                    <li>Vice President of the Student Union, Faculty of Social Sciences (Academic Year 2025)</li>
+                    <li>Head of the "Doi Suthep Pilgrimage for Freshmen" Project, Faculty of Social Sciences</li>
+                    <li>Head of the "MC of SOC 2025" Project, Faculty of Social Sciences</li>
+                    <li>Head of the "SOC Vintage Night 2025" Project: Music for Creative Skill Development and Social
+                        Contribution</li>
+                </ul>
+            </div>
+
+            <!-- =====================================================
+           PORTFOLIO PART 2 : Business — Cruxology Store
+           มีปุ่มสลับธีมเป็นแนว Y2K Punk เฉพาะกล่องนี้
+           ===================================================== -->
+            <div class="portfolio-block business-block mb-5" id="cruxologyBlock">
+                <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
+                    <h3 class="portfolio-block-title mb-0">Business</h3>
+                    <button type="button" class="btn-theme-toggle" id="y2kToggle">
+                        ⚡ Y2K Punk Mode
+                    </button>
+                </div>
+
+                <div class="row g-4 align-items-center">
+                    <!-- รูปร้าน / สินค้า -->
+                    <div class="col-lg-5">
+                        <div class="business-img-frame">
+                            <!-- แทนที่ src ด้วยรูปร้านจริง เช่น assets/cruxology-1.jpg -->
+                            <img src="assets/cruxology-1.png" alt="Cruxology Store"
+                                onerror="this.src='https://via.placeholder.com/500x500.png?text=Cruxology+Store'">
+                        </div>
+                    </div>
+
+                    <!-- ข้อความ + เพลง -->
+                    <div class="col-lg-7">
+                        <h4 class="business-name">Cruxology Store</h4>
+                        <p class="business-tagline">Owner of Cruxology Store</p>
+                        <p class="business-desc">
+                            "Cruxology Store" is a curated second-hand clothing store specializing in Gothic and Y2K
+                            fashion.
+                            We make alternative style accessible to everyone by offering unique, affordable pieces that
+                            help
+                            young people express their individuality with confidence. Every item is carefully selected
+                            to
+                            deliver a stylish, high-quality look without the high price tag — because great taste
+                            doesn't
+                            have to be expensive.
+                        </p>
+
+                        <!-- เพลงประกอบ -->
+                        <div class="audio-player-box">
+                            <p class="audio-label">🎵 Now Playing — "Come As You Are" · Nirvana</p>
+                            <!-- วางไฟล์เพลงของคุณไว้ที่ assets/come-as-you-are.mp3 -->
+                            <audio controls class="w-100">
+                                <source src="assets/come-as-you-are.mp3" type="audio/mpeg">
+                                Your browser does not support the audio element.
+                            </audio>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- =====================================================
+           PORTFOLIO PART 3 : Art Idea
+           มีปุ่มสลับธีมเป็นแนว Art สีแดงเลือดหมู เฉพาะกล่องนี้
+           ===================================================== -->
+            <div class="portfolio-block art-block" id="artBlock">
+                <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
+                    <h3 class="portfolio-block-title mb-0">Art Idea</h3>
+                    <button type="button" class="btn-theme-toggle" id="artToggle">
+                        🩸 Art Mode
+                    </button>
+                </div>
+
+                <div class="row g-4">
+                    <!-- แทนที่ src ด้วยรูปผลงานจริงของคุณ เช่น assets/art-1.jpg ... assets/art-6.jpg -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="art-img-frame">
+                            <img src="assets/art-1.png" alt="Art piece 1"
+                                onerror="this.src='https://via.placeholder.com/400x400.png?text=Art+01'">
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="art-img-frame">
+                            <img src="assets/art-2.png" alt="Art piece 2"
+                                onerror="this.src='https://via.placeholder.com/400x400.png?text=Art+02'">
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="art-img-frame">
+                            <img src="assets/art-3.png" alt="Art piece 3"
+                                onerror="this.src='https://via.placeholder.com/400x400.png?text=Art+03'">
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="art-img-frame">
+                            <img src="assets/art-4.png" alt="Art piece 4"
+                                onerror="this.src='https://via.placeholder.com/400x400.png?text=Art+04'">
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="art-img-frame">
+                            <img src="assets/art-5.png" alt="Art piece 5"
+                                onerror="this.src='https://via.placeholder.com/400x400.png?text=Art+05'">
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="art-img-frame">
+                            <img src="assets/art-6.png" alt="Art piece 6"
+                                onerror="this.src='https://via.placeholder.com/400x400.png?text=Art+06'">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ============ CONTACT SECTION ============ -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <p class="eyebrow">Get in touch</p>
+                <h2 class="section-title">Contact</h2>
+            </div>
+
+            <div class="row justify-content-center text-center g-4">
+                <div class="col-md-4">
+                    <div class="contact-item">
+                        <h6>Email</h6>
+                        <p><a href="mailto:nichanannina15@gmail.com">nichanannina15@gmail.com</a></p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="contact-item">
+                        <h6>Phone</h6>
+                        <p><a href="tel:0615251355">061-525-1355</a></p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="contact-item">
+                        <h6>Social</h6>
+                        <p>
+                            Instagram: <a href="https://instagram.com/.xicha" target="_blank"
+                                rel="noopener">.xicha</a><br>
+                            Facebook: <a href="#" target="_blank" rel="noopener">Nichanan Thanpuan</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer-section text-center">
+        <div class="container">
+            <p class="mb-0">&copy; <span id="year"></span> ninooreosmoothie</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>

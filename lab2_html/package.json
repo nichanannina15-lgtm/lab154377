@@ -1,0 +1,19 @@
+{
+  "name": "lab1_nodejs",
+  "version": "1.0.0",
+  "description": "lab1 nodejs",
+  "keywords": [
+    "lab1",
+    "nodejs"
+  ],
+  "license": "ISC",
+  "author": "ninooreosmoothie",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
